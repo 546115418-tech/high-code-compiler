@@ -17,7 +17,7 @@ HC Toolchain是一个完整的编译工具链，包含汇编器、高级语言�
 
 ### 从源码构建
 ```bash
-git clone https://github.com/546115418-tech/high-code-compiler.git
+git clone https://github.com/mkz2026/high-code-compiler.git
 cd high-code-compiler
 
 # 使用 Make
